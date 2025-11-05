@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AMD WebApp — Offline Helper</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="topbar"><div class="logo">AMD WebApp</div><div class="controls"><button id="langBtn" class="btn">English</button><button class="btn" onclick="openGallery()">📸 معرض الصور</button></div></header>
+<main>
+<section class="hero section"><h1 id="title">التنكس البقعي المرتبط بالسن (AMD)</h1><p id="subtitle">نسخة تعمل دون اتصال (باستخدام صور محلية عند توفرها)</p></section>
+<section id="gallerySection" class="section" style="display:none;">
+  <div class="section-head"><h2 id="galleryTitle">📸 معرض الصور – AMD Visual Gallery</h2>
+    <div class="gallery-controls">
+      <button class="btn small" onclick="showGalleryTab('normal')">العين السليمة<br><small>Normal Retina</small></button>
+      <button class="btn small" onclick="showGalleryTab('dry')">التنكس الجاف<br><small>Dry AMD</small></button>
+      <button class="btn small" onclick="showGalleryTab('wet')">التنكس الرطب<br><small>Wet AMD</small></button>
+      <button class="btn small" onclick="showGalleryTab('oct')">صور OCT<br><small>OCT Images</small></button>
+      <button class="btn small" onclick="showGalleryTab('treatment')">العلاج<br><small>Treatment</small></button>
+      <button class="btn small" onclick="goHome()">العودة للرئيسية</button>
+    </div>
+  </div>
+  <div id="galleryContainer" class="gallery-grid"></div>
+  <div id="lightbox" class="lightbox" style="display:none;"><div class="lightbox-inner"><button class="btn close" onclick="closeLightbox()">إغلاق / Close</button><img id="lightboxImg" src="" alt=""><div id="lightboxCaption" class="caption"></div><div style="margin-top:8px;"><a id="lightboxSource" href="#" target="_blank">المصدر / Source</a></div></div></div>
+</section>
+<section class="section about"><h3 id="aboutTitle">معلومات سريعة</h3><p id="aboutText">استخدم زر "معرض الصور" لعرض صور طبية عن الشبكية وAMD. إذا نفدت الصور المحلية، سيتم تحميلها من الإنترنت.</p></section>
+</main>
+<script src="js/retina-gallery.js"></script>
+</body></html>
